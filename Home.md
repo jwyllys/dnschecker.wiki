@@ -10,3 +10,5 @@ This is written in Visual Basic.NET and you must either compile it or download t
 
 If you just want the executable, download CheckDNS.exe.
 
+![](https://raw.githubusercontent.com/jwyllys/dnschecker/master/screenshot.png)
+
